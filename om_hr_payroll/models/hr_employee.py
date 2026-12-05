@@ -11,6 +11,7 @@ class HrEmployee(models.Model):
     struct_id = fields.Many2one(
         related="current_version_id.struct_id",
         string='Salary Structure',
+        groups="hr.group_hr_user",
         store=True,
         readonly=False
     )
